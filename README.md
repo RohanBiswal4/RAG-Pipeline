@@ -21,6 +21,20 @@ Most RAG portfolio projects wire together `langchain.retrievers` and call it don
 | 9. Evaluation | Synthetic retrieval eval (Recall@k, MRR, NDCG@k) + answer-quality checks (citation validity, lexical faithfulness) |
 | 10. Conversational memory | Query condensation — LLM rewrites follow-up questions into standalone queries before retrieval, resolving pronouns against chat history |
 
+## Architecture
+
+**1. Data ingestion & indexing** — papers to two parallel indexes:
+
+![Data ingestion and indexing](/01_ingestion_indexing.png)
+
+**2. Query condensation & hybrid retrieval** — a query (possibly a vague follow-up) becomes a ranked, fused list of chunks:
+
+![Query condensation and hybrid retrieval](/02_query_retrieval.png)
+
+**3. Context packing & generation** — fused chunks become a cited answer:
+
+![Context packing and generation](/03_context_generation.png)
+
 ## Example output
 
 **Multi-turn conversation** (query condensation correctly resolves "it" / "that" across turns):
