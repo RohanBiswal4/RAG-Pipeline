@@ -1,0 +1,32 @@
+# Generated data (regenerate by running the notebook)
+data/
+data/raw_pdfs/
+data/raw_text/
+data/chunks/
+data/index/
+data/eval/
+
+# Model weights / caches
+*.bin
+*.safetensors
+*.pt
+*.npy
+.cache/
+huggingface/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.egg-info/
+venv/
+.venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Env / secrets
+.env
+*.env

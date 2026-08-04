@@ -1,0 +1,7 @@
+arxiv
+pypdf
+transformers
+accelerate
+torch
+numpy
+bitsandbytes
